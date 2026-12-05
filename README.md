@@ -19,8 +19,10 @@ I turn business questions into reliable reporting datasets, clear dashboards and
 - **Analytics adoption:** dashboard cataloging, Tableau Server metadata analysis, user guidance and training support.
 
 ## Featured analytics projects
+
 | Project | Business question | Data | Explore |
 | --- | --- | --- | --- |
+| **Jamaica Workforce & Opportunity** | How do youth unemployment, participation and sector employment differ? | World Bank / ILO modeled annual estimates, 2010–2025 | [Dashboard](https://public.tableau.com/app/profile/jul.dev/viz/JamaicaWorkforceandOpportunity/01WorkforceBrief) · [Case study](https://github.com/Jdevonish25/Jdevonish25/blob/main/portfolio/Jamaica-Workforce-case-study.md) |
 | **Jamaica Energy Pulse** | How do electricity sources, customer-class sales and average charges compare? | Official METT/JPS annual statistics, 2021–2025; 2025 preliminary | [Dashboard](https://public.tableau.com/app/profile/jul.dev/viz/JamaicaEnergyPulse_17957981668130/01EnergyPulse) · [Case study](https://github.com/Jdevonish25/Jdevonish25/blob/main/portfolio/Jamaica-Energy-Pulse-case-study.md) |
 | **Financial Complaints Intelligence** | Where do reported financial-service issues concentrate, and how do company responses compare? | Official U.S. CFPB complaints, received 2024–2025 | [Dashboard](https://public.tableau.com/app/profile/jul.dev/viz/FinancialComplaintsIntelligence/01ExecutiveBrief) · [Case study](https://github.com/Jdevonish25/Jdevonish25/blob/main/portfolio/Financial-Complaints-Intelligence-case-study.md) |
 | **Jamaica Health Pulse** | How do chronic-disease mortality trends and survey prevalence differ across time and population groups? | Official MOHW reports; mortality 1996–2023 and survey 2016–17 | [Dashboard](https://public.tableau.com/app/profile/jul.dev/viz/JamaicaHealthPulse/01NationalBrief) · [Case study](https://github.com/Jdevonish25/Jdevonish25/blob/main/portfolio/Jamaica-Health-Pulse-case-study.md) |

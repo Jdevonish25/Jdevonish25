@@ -1,10 +1,22 @@
 # Analytics Portfolio | Julian Devonish
 
-Twelve analytics projects combining HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
+Thirteen analytics projects combining HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
 
 **Start with the live dashboard** and its Data & Methodology, Data & guide or Start Here view. Use the case studies to understand decisions, measures and limitations. Download the HTML/SVG source bundle or Tableau workbook to inspect the implementation.
 
 **[Back to my profile](https://github.com/Jdevonish25)** · **[All live dashboards](https://public.tableau.com/app/profile/jul.dev/vizzes)** · **[Machine learning capstone](https://github.com/Jdevonish25/Capstone_FMA_Project)**
+
+## Jamaica Workforce & Opportunity
+
+[Open dashboard](https://public.tableau.com/app/profile/jul.dev/viz/JamaicaWorkforceandOpportunity/01WorkforceBrief) · [Download workbook](Jamaica%20Workforce%20and%20Opportunity.twbx) · [Case study](Jamaica-Workforce-case-study.md) · [Source and checks](Jamaica-Workforce-source.zip)
+
+![Workforce overview](Jamaica-Workforce-overview.png)
+
+**Decision context:** explore unemployment, youth opportunity, participation gaps and employment concentration in Jamaica. Three Tableau views pair an executive brief with sex comparisons and a clear denominator guide.
+
+**Evidence:** 240 annual facts across 15 World Bank WDI / ILO modeled-estimate series, 2010–2025. Python validates source hashes, completeness, annual changes and sector totals; an embedded Hyper extract keeps the workbook portable.
+
+**Interpretation:** modeled annual estimates are distinct from current quarterly national survey results. No vacancy, salary or causal claims are made. Youth unemployment refers to the youth labour force, not all young people.
 
 ## Jamaica Energy Pulse
 
