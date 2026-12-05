@@ -1,10 +1,22 @@
 # Analytics Portfolio | Julian Devonish
 
-Thirteen analytics projects combining HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
+Fourteen analytics projects combining HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
 
 **Start with the live dashboard** and its Data & Methodology, Data & guide or Start Here view. Use the case studies to understand decisions, measures and limitations. Download the HTML/SVG source bundle or Tableau workbook to inspect the implementation.
 
 **[Back to my profile](https://github.com/Jdevonish25)** · **[All live dashboards](https://public.tableau.com/app/profile/jul.dev/vizzes)** · **[Machine learning capstone](https://github.com/Jdevonish25/Capstone_FMA_Project)**
+
+## Jamaica Import Exposure
+
+[Open dashboard](https://public.tableau.com/app/profile/jul.dev/viz/JamaicaImportExposure/01ImportBrief) · [Workbook](Jamaica%20Import%20Exposure.twbx) · [Case study](Jamaica-Import-Exposure-case-study.md) · [Data, Python and checks](Jamaica-Import-Exposure-source.zip)
+
+![Jamaica Import Exposure](Jamaica-Import-Exposure-overview.png)
+
+**Decision context:** identify the products and supplying origins behind Jamaica’s import bill and explore concentrated sourcing. Four Tableau views combine trade history, ranked chapters, supplier distributions and an illustrative price sensitivity lab.
+
+**Evidence:** annual official UN Comtrade goods data, 2015–2025. Python reconciles complete chapter and origin breakdowns to world totals and preserves cached responses, request URLs and hashes. Supplier detail covers the ten largest import chapters in 2025.
+
+**Interpretation:** nominal US$ goods trade; imports CIF, exports FOB. Concentration does not prove shortages or domestic dependence. Scenario outputs are explicitly hypothetical, with fixed quantities and sourcing.
 
 ## Jamaica Workforce & Opportunity
 
