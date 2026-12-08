@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "financial_observations": 78,
+  "segment_observations": 8,
+  "cost_observations": 26,
+  "proposed_actions": 4,
+  "checks": [
+    "Source value presence by printed page",
+    "Income less direct costs equals gross profit",
+    "Operating less finance and tax equals group profit",
+    "Segment income reconciles to group income",
+    "Direct cost categories reconcile",
+    "Opening cash plus movement plus FX equals closing net cash",
+    "Balance-sheet cash less overdraft equals cash-flow closing cash",
+    "Unique financial year/metric grain",
+    "Profit change bridge reconciles",
+    "Full pre-FX cash waterfall reconciles",
+    "Raw report SHA-256",
+    "Official Microsoft PBIR schema validation",
+    "All visuals within page bounds"
+  ],
+  "selected_adjustment_JMDm": 451,
+  "cash_residual_2025_JMDm": -26.841000000000122,
+  "native_pages": 7,
+  "schema_validated_files": 145,
+  "measures": 73,
+  "scenario_default_incremental_gross_profit_JMDm": 272.487225
+}

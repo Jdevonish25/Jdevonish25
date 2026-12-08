@@ -1,10 +1,22 @@
 # Analytics Portfolio | Julian Devonish
 
-Fifteen analytics projects combining Power BI, HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
+Sixteen analytics projects combining Power BI, HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
 
 **Start with the live dashboard** and its Data & Methodology, Data & guide or Start Here view. Use the case studies to understand decisions, measures and limitations. Download the HTML/SVG source bundle or Tableau workbook to inspect the implementation.
 
 **[Back to my profile](https://github.com/Jdevonish25)** · **[All live dashboards](https://public.tableau.com/app/profile/jul.dev/vizzes)** · **[Machine learning capstone](https://github.com/Jdevonish25/Capstone_FMA_Project)**
+
+## Supreme Ventures Performance Intelligence · Power BI
+
+[Public report showcase](https://jdevonish25.github.io/Jdevonish25/power-bi/supreme-ventures/) · [Interactive PBIX](Supreme-Ventures-Performance-Intelligence.pbix) · [Seven-page PDF](Supreme-Ventures-Performance-Intelligence.pdf) · [Case study](Supreme-Ventures-Performance-Intelligence-case-study.md) · [Full project](Supreme-Ventures-Performance-Intelligence-Full-Project.zip)
+
+![Supreme Ventures Power BI executive brief](Supreme-Ventures-Performance-Intelligence-overview.png)
+
+**Context:** an enhancement of a BI Analyst interview assessment case study. Seven native Power BI pages connect performance, earnings quality, segment economics, cash commitments, illustrative scenarios and a proposed decision roadmap.
+
+**Evidence:** SVL's public FY2025 Annual Report with FY2024 comparatives. Python source checks, four SQL analyses, explicit DAX calculations, a source register and data dictionary document the workflow. No confidential employer or operational records are included.
+
+**Access and limits:** actual report exports are publicly viewable; interactive filters and scenarios operate in the downloadable PBIX. Audited results, management estimates and analyst proposals remain distinct. This is independent portfolio work, not an official SVL report or forecast.
 
 ## Jamaica Cost of Living & Purchasing Power · Power BI
 
