@@ -16,15 +16,15 @@ The assessment's four analytical areas—current state, areas of concern, recomm
 
 | Page | Question | Interaction |
 | --- | --- | --- |
-| Executive brief | Is growth converting into earnings and cash? | Financial year and comparison-metric dropdowns |
-| Earnings quality | Why did Group profit rise while operating earnings fell? | Profit-change driver selection; reported vs selected-adjusted margin |
-| Segment economics | Which segments produce income and reportable returns? | Financial year and segment selection |
-| Cash resilience | How were operating cash inflows used? | Financial year; full annual pre-FX waterfall |
-| Scenario lab | How sensitive is gross profit to income and margin assumptions? | Independent income-growth and margin-shift inputs |
-| Decision roadmap | What action, owner and internal evidence follow each concern? | Focus-area filter across the proposal and measurement registers |
-| Data guide | What can the evidence support? | Sources, definitions, defaults and boundaries |
+| Executive Performance Overview | Is growth converting into earnings and cash? | Financial year and comparison-metric dropdowns |
+| Profitability & Earnings Quality | Why did Group profit rise while operating earnings fell? | Profit-change driver selection; reported vs selected-adjusted margin |
+| Business Segment Performance | Which segments produce income and reportable returns? | Financial year and segment selection |
+| Cash Flow, Liquidity & Financial Resilience | How were operating cash inflows used? | Financial year; full cash bridge including opening, FX and closing balances |
+| Financial Scenario & Sensitivity Analysis | How sensitive is gross profit to income and margin assumptions? | Independent income-growth and margin-shift inputs |
+| Strategic Priorities & Action Plan | What action, owner and internal evidence follow each concern? | Focus-area filter across the proposal and measurement registers |
+| Data Sources, Definitions & Methodology | What can the evidence support? | Sources, definitions, defaults and boundaries |
 
-Open the final `.pbix` in a current Power BI Desktop. Use **Ctrl+click** on page-navigation buttons in Desktop edit mode. Financial-year slicers default to FY2025 when All is shown. The comparison metric defaults to Gaming income; the scenario defaults to 0% income growth and +0.50 percentage points in gross margin. Pages have independent controls. Clear selections by clicking a selected mark again or the visual's blank area. Scenario inputs are assumptions, not approved targets or forecasts.
+Open the final `.pbix` in a current Power BI Desktop. Use **Ctrl+click** on page-navigation buttons in Desktop edit mode. Financial-year slicers save an explicit FY2025 single selection with Select All disabled. The comparison metric defaults to Gaming income; the scenario defaults to 0% income growth and 0.00 percentage points in gross margin (unchanged baseline). Pages have independent controls. Clear selections by clicking a selected mark again or the visual's blank area. Scenario inputs are assumptions, not approved targets or forecasts.
 
 ## Evidence and findings
 
@@ -69,6 +69,16 @@ Install the requirements, then run `python fetch_source.py`, `python prepare.py`
 This is a static FY2025 study with FY2024 comparatives, reviewed 8 December 2026—not a 2026 trading assessment. No monthly observations, transaction records, customer data, site-level returns, covenant buffers or outage logs are manufactured. Lost ticket sales of J$4bn are a management estimate, not audited realised revenue or recoverable profit. Receivables growth does not prove overdue balances. Sports Betting is a broad reportable segment. Fixed-odds income is already net of prizes, so those prizes must not be deducted twice. Group net profit differs from profit attributable to shareholders. Annual cash generation does not substitute for a 13-week cash forecast.
 
 The roadmap and base/upside/downside narratives remain analyst proposals, dependent on permissions, budgets, internal data, financial review and relevant operational safeguards. No investment recommendation or gambling strategy is provided.
+
+## Release 2.0 — executive clarity and usability
+
+Rebuilt at 1600 × 900 with a light executive theme, six executive KPIs with historical context, dynamic period and takeaway, complete endpoint-and-movement bridges, direct-cost change analysis, segment reconciliation, liquidity snapshot, analyst-defined cash commitment coverage, zero-change scenario defaults and an independent two-variable sensitivity matrix. Native page navigation and reset bookmarks are included. The evidence register is filterable and links to the official report.
+
+The bridge visuals deliberately show endpoint balances and signed movement bars: endpoints are not additional movements. Intermediate profit drivers equal the change between endpoints; opening cash plus movements including FX equals closing cash. Currency is J$m unless explicitly J$B. No monthly data or unsupported operational outcomes are introduced.
+
+The semantic model remains intentionally disconnected: DAX chooses year/metric; segment measures respect marks; historical Group totals remain unaffected; scenario axes are independent of controls. Fact columns use summarizeBy none. Measures have display folders. Income assumptions range −10% to +10%, step 0.5%; margin assumptions −2pp to +2pp, step 0.25pp. Both default to zero. FY2024 growth is unavailable without FY2023 evidence.
+
+The full-precision selected-adjusted margin movement rounds to **−0.25pp** (22.58% comparative versus 22.34% current after display rounding). The report uses unrounded underlying values.
 
 ## Public viewing
 

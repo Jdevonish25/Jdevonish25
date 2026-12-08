@@ -17,12 +17,16 @@
     "Full pre-FX cash waterfall reconciles",
     "Raw report SHA-256",
     "Official Microsoft PBIR schema validation",
-    "All visuals within page bounds"
+    "All visuals within page bounds",
+    "Segment results plus other income/property gain reconcile to Group operating profit in both years",
+    "Zero scenario exactly matches audited baseline",
+    "Margin +0.50pp yields J$272.487225m at unchanged income",
+    "Independent two-variable sensitivity axes"
   ],
   "selected_adjustment_JMDm": 451,
   "cash_residual_2025_JMDm": -26.841000000000122,
   "native_pages": 7,
-  "schema_validated_files": 145,
-  "measures": 73,
-  "scenario_default_incremental_gross_profit_JMDm": 272.487225
+  "schema_validated_files": 175,
+  "measures": 101,
+  "scenario_default_incremental_gross_profit_JMDm": 0.0
 }

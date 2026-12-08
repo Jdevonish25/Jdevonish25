@@ -35,3 +35,12 @@ All currency fact values are J$ million. Published audited inputs are J$000 and 
 | Incremental gross profit | Scenario gross profit − audited FY2025 gross profit |
 
 Financial and scenario measures use explicit context rather than summing indices, ratios or unrelated metrics. The model intentionally keeps facts and parameter tables separate; no synthetic transaction-level star schema is presented as observed data. Page-local slicers and marks do not create a single shared cross-page selection state.
+
+## Version 2 additions
+
+- Cash commitment coverage = operating cash / (cash capex + distributions), approximately 0.99x in FY2025. Analyst-defined, not a covenant.
+- Segment reconciliation = sum of segment results + other income + investment-property gain = Group operating profit, for both years. Source: statement p.90 and segment note pp.143–144.
+- Zero scenario = 0% growth, 0.00pp margin shift; exactly reproduces full-precision audited gross profit.
+- Independent Income axis and Margin axis feed the sensitivity matrix.
+- Definition lookup filters by evidence category without filtering the financial facts.
+- Profit/Cash bridge endpoints are balances; intermediate bars are signed movements.
