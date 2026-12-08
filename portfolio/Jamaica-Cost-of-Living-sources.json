@@ -1,0 +1,38 @@
+[
+  {
+    "file": "RS.CPI.00.xls",
+    "sheet": "RS.CPI.00",
+    "region": "Kingston Metro",
+    "url": "https://boj.org.jm/wp-content/uploads/2020/10/RS.CPI.00.xls",
+    "sha256": "2b1a2a1eb4315263532b4fe0d208ddaeeab437affc37552b58d6d1b321942f81",
+    "base": "December 2019 = 100",
+    "range": "Apr 2020 - Oct 2026"
+  },
+  {
+    "file": "RS.CPI.01.xls",
+    "sheet": "RS.CPI.01",
+    "region": "Other Urban",
+    "url": "https://boj.org.jm/wp-content/uploads/2020/10/RS.CPI.01.xls",
+    "sha256": "12d43d0426fcb4d8cd49cb33c1b3cf6a73e7006be019acfa8461774c80c8cdcd",
+    "base": "December 2019 = 100",
+    "range": "Apr 2020 - Oct 2026"
+  },
+  {
+    "file": "RS.CPI.02.xls",
+    "sheet": "RS.CPI.02",
+    "region": "Rural",
+    "url": "https://boj.org.jm/wp-content/uploads/2020/10/RS.CPI.02.xls",
+    "sha256": "4f3a8dc99d58190322c9ef5cde9793cfc2bf9dd41a3be4d6f1c505e065bae2e1",
+    "base": "December 2019 = 100",
+    "range": "Apr 2020 - Oct 2026"
+  },
+  {
+    "file": "RS.CPI.03.xls",
+    "sheet": "RS.CPI.03",
+    "region": "All Jamaica",
+    "url": "https://boj.org.jm/wp-content/uploads/2020/10/RS.CPI.03.xls",
+    "sha256": "4bbb0e98471137109f8e7fe521d1543d8086cb8fbdd7b013ece7f656419451fb",
+    "base": "December 2019 = 100",
+    "range": "Jan 2020 - Oct 2026"
+  }
+]

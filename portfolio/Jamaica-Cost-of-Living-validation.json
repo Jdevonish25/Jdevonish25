@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "facts": 4466,
+  "native_report_pages": 5,
+  "schema_validated_files": 93,
+  "scenario_default_budget": 50000,
+  "scenario_default_cost": 75373.39871482886,
+  "checks": [
+    "typed source observations",
+    "source hashes",
+    "unique grain",
+    "official latest CPI cross-check",
+    "price-change identities",
+    "purchasing-power identity",
+    "scenario arithmetic",
+    "official Microsoft PBIR schema validation",
+    "visual canvas bounds"
+  ]
+}

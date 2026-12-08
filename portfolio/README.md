@@ -1,10 +1,22 @@
 # Analytics Portfolio | Julian Devonish
 
-Fourteen analytics projects combining HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
+Fifteen analytics projects combining Power BI, HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
 
 **Start with the live dashboard** and its Data & Methodology, Data & guide or Start Here view. Use the case studies to understand decisions, measures and limitations. Download the HTML/SVG source bundle or Tableau workbook to inspect the implementation.
 
 **[Back to my profile](https://github.com/Jdevonish25)** · **[All live dashboards](https://public.tableau.com/app/profile/jul.dev/vizzes)** · **[Machine learning capstone](https://github.com/Jdevonish25/Capstone_FMA_Project)**
+
+## Jamaica Cost of Living & Purchasing Power · Power BI
+
+[Public report showcase](https://jdevonish25.github.io/Jdevonish25/power-bi/jamaica-cost-of-living/) · [Power BI report](Jamaica-Cost-of-Living.pbix) · [Five-page PDF](Jamaica-Cost-of-Living.pdf) · [Case study](Jamaica-Cost-of-Living-case-study.md) · [Source and checks](Jamaica-Cost-of-Living-source.zip)
+
+![Power BI price brief](Jamaica-Cost-of-Living-overview.png)
+
+**Decision context:** translate Jamaican inflation into category, regional and purchasing-power comparisons. Five native Power BI pages include a documented budget and income scenario.
+
+**Evidence:** 4,466 official STATIN CPI observations distributed by BOJ, 2020–October 2026, all on the December 2019 base. Python preparation, Power Query import and 29 DAX measures; embedded data in the portable PBIX.
+
+**Access:** the public showcase contains actual report exports and downloads; interactive filtering is available in Power BI Desktop. The gallery is not a Power BI service embed. Budget and income inputs are illustrative; CPI does not measure absolute regional cost levels.
 
 ## Jamaica Import Exposure
 

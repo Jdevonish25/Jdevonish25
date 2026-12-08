@@ -8,7 +8,7 @@ I turn business questions into reliable reporting datasets, clear dashboards and
 
 ## What I bring
 
-- **Business intelligence:** interactive Tableau dashboards, KPI definitions, calculated fields, filters and management reporting.
+- **Business intelligence:** interactive Tableau and Power BI reports, KPI definitions, calculated fields, filters and management reporting.
 
 - **Data development:** Python workflows for Excel ingestion, transformation and PostgreSQL loading, with execution logging.
 
@@ -22,6 +22,7 @@ I turn business questions into reliable reporting datasets, clear dashboards and
 
 | Project | Business question | Data | Explore |
 | --- | --- | --- | --- |
+| **Jamaica Cost of Living · Power BI** | How do price changes affect purchasing power and an illustrative household budget? | Official STATIN CPI via BOJ, 2020–Oct 2026 | [Report showcase](https://jdevonish25.github.io/Jdevonish25/power-bi/jamaica-cost-of-living/) · [Case study](https://github.com/Jdevonish25/Jdevonish25/blob/main/portfolio/Jamaica-Cost-of-Living-case-study.md) |
 | **Jamaica Import Exposure** | What drives the import bill and where is sourcing concentrated? | UN Comtrade official goods trade, 2015–2025 | [Dashboard](https://public.tableau.com/app/profile/jul.dev/viz/JamaicaImportExposure/01ImportBrief) · [Case study](https://github.com/Jdevonish25/Jdevonish25/blob/main/portfolio/Jamaica-Import-Exposure-case-study.md) |
 | **Jamaica Workforce & Opportunity** | How do youth unemployment, participation and sector employment differ? | World Bank / ILO modeled annual estimates, 2010–2025 | [Dashboard](https://public.tableau.com/app/profile/jul.dev/viz/JamaicaWorkforceandOpportunity/01WorkforceBrief) · [Case study](https://github.com/Jdevonish25/Jdevonish25/blob/main/portfolio/Jamaica-Workforce-case-study.md) |
 | **Jamaica Energy Pulse** | How do electricity sources, customer-class sales and average charges compare? | Official METT/JPS annual statistics, 2021–2025; 2025 preliminary | [Dashboard](https://public.tableau.com/app/profile/jul.dev/viz/JamaicaEnergyPulse_17957981668130/01EnergyPulse) · [Case study](https://github.com/Jdevonish25/Jdevonish25/blob/main/portfolio/Jamaica-Energy-Pulse-case-study.md) |
