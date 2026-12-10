@@ -1,10 +1,18 @@
 # Analytics Portfolio | Julian Devonish
 
-Sixteen analytics projects combining Power BI, HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
+Seventeen analytics projects combining Power BI, HTML/SVG and Tableau dashboards, including Jamaican credit and lending intelligence.
 
 **Start with the live dashboard** and its Data & Methodology, Data & guide or Start Here view. Use the case studies to understand decisions, measures and limitations. Download the HTML/SVG source bundle or Tableau workbook to inspect the implementation.
 
 **[Back to my profile](https://github.com/Jdevonish25)** · **[All live dashboards](https://public.tableau.com/app/profile/jul.dev/vizzes)** · **[Machine learning capstone](https://github.com/Jdevonish25/Capstone_FMA_Project)**
+
+## Banking Performance & Risk Intelligence · Power BI
+
+[Public showcase](https://jdevonish25.github.io/Jdevonish25/power-bi/banking-intelligence/) · [Interactive PBIX](Banking-Performance-Risk-Intelligence.pbix) · [Six-page PDF](Banking-Performance-Risk-Intelligence.pdf) · [Case study](Banking-Performance-Risk-Intelligence-case-study.md) · [Full project](Banking-Performance-Risk-Intelligence-Full-Project.zip)
+
+![Executive Banking Pulse](Banking-Performance-Risk-Intelligence-overview.png)
+
+**Reporting focus:** funding growth, credit quality, profitability, same-quarter peer context and illustrative stress assumptions. 207 actual FDIC observations across nine selected US bank charters and 23 quarters. Python source checks, SQL, Power Query, explicit DAX and reproducible definitions accompany six native pages. Public previews are static; interactions operate in the downloadable PBIX. This is independent portfolio work, not an official bank report.
 
 ## Supreme Ventures Performance Intelligence · Power BI
 

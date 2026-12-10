@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "rows": 207,
+  "banks": 9,
+  "quarters": 23,
+  "period": "2021 Q1\u20132026 Q3",
+  "checks": [
+    "Unique bank-quarter grain",
+    "Complete 9 \u00d7 23 panel",
+    "No missing required fields",
+    "Gross loan mix exactly reconciles",
+    "Net loans <= gross loans <= assets",
+    "Source ratios retained without summing",
+    "SQL latest-period peer analysis executed"
+  ],
+  "monetary_unit": "USD thousands in source; divide by 1,000,000 for US$ billion; ratios percentage points / 100",
+  "schema_files": 161,
+  "measures": 60,
+  "pnc_peer_noncurrent_median_pct": 0.9912469093383237,
+  "pnc_20pct_outflow_funding_gap_USDbn": 3.9188,
+  "pnc_100bps_migration_additional_noncurrent_USDm": 3790.31,
+  "additional_checks": [
+    "All 207 loan-mix identities",
+    "All 207 zero scenarios",
+    "All scenario parameter combinations bounded and non-negative",
+    "PNC 20% outflow and 100bps migration independently reconciled",
+    "Official Microsoft PBIR schemas and visual bounds"
+  ]
+}

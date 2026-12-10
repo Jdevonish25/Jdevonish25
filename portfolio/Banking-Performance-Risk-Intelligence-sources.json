@@ -1,0 +1,12 @@
+{
+  "url": "https://api.fdic.gov/banks/financials?filters=CERT%3A%286384+OR+6548+OR+9846+OR+57957+OR+6672+OR+12368+OR+6560+OR+17534+OR+588%29+AND+REPDTE%3A%5B20210331+TO+20260930%5D&fields=CERT%2CNAME%2CREPDTE%2CASSET%2CDEP%2CLNLSGR%2CLNLSNET%2CLNRE%2CLNCI%2CLNCON%2CNCLNLS%2CNCLNLSR%2CNTLNLSR%2CNIMY%2CROA%2CEEFFR%2CRBC1AAJ%2CEQ%2CINTINC%2CEINTEXP&limit=10000&sort_by=REPDTE&sort_order=ASC&format=json",
+  "retrieved": "2026-12-10",
+  "sha256": "966c96d1cb33eaa7e881fa6e918245d29ef7fc8f2ac029e1bc00019a39a5cac9",
+  "index": {
+    "name": "risview_20261119164126",
+    "createTimestamp": "2026-11-19T16:41:28Z"
+  },
+  "scope": "Nine selected US bank charters, not a representative market sample. Bank-level filings, not holding-company consolidated results.",
+  "definitions": "https://api.fdic.gov/banks/docs/risview_properties.yaml",
+  "definitions_sha256": "b257457e4e821d6a0d9f88ffc4e6e0da80e4ccf67fa394cadb21587b50b23d59"
+}
